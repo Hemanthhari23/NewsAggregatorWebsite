@@ -1,0 +1,17 @@
+*{
+    /* border: 1px solid red; */
+    font-family: sans-serif;
+}
+.navbar-brand{
+    width: 10%;
+}
+.nav-item .nav-link{
+    color: white;
+    font-weight: bold;
+}
+.fa-bars{
+    color: white;
+}
+#Home{
+    margin-top: 3.5%;
+}
