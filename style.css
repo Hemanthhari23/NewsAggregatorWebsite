@@ -15,3 +15,31 @@
 #Home{
     margin-top: 3.5%;
 }
+.fcontent p{
+    color: rgb(221, 212, 212);
+    padding-top: 2%;
+}
+.fcontent h4{
+    font-weight: bold;
+    color: white;
+}
+.icons .fa-brands{
+    font-size: 25px;
+    color: white;
+    margin-right: 1%;
+}
+.icons .fa-brands:hover{
+    color: skyblue;
+}
+/* #marqueeTag{
+    margin-top: 5%;
+    margin-bottom: -5%;
+} */
+@media all and (min-width:349px) and (max-width:1400px) {
+    #marqueeTag{
+        margin-top: 5%;
+        margin-bottom: -5%;
+        color: red;
+        font-size: 5px;
+    }
+}

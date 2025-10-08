@@ -6,6 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>News Website</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="NewsIcon.png">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
     integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
   <script src="https://kit.fontawesome.com/1bd9c71602.js" crossorigin="anonymous"></script>
@@ -17,8 +18,7 @@
 
   <nav class="navbar navbar-expand-lg fixed-top bg-dark">
     <div class="container-fluid">
-      <a class="navbar-brand" href="#"><img
-          src="https://www.nicepng.com/png/full/265-2650267_organic-organic-herb-logo.png" alt="" width="25%"></a>
+      <a class="navbar-brand" href="#"><img src="NewsIcon.png" alt="" width="25%"></a>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
         aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
         <!-- <span class="navbar-toggler-icon"></span> -->
@@ -30,7 +30,7 @@
             <a class="nav-link active" aria-current="page" href="#Home">Home</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="#Business">Business</a>
+            <a class="nav-link active" href="#Business">Business</a>
           </li>
           <li class="nav-item">
             <a class="nav-link active" aria-current="page" href="#Sports">Sports</a>
@@ -52,6 +52,23 @@
     </div>
   </nav>
 
+  <!-- Marquee Tag -->
+  <section id="marqueeTag">
+    <div class="container">
+      <div class="row">
+        <div class="col-12 col-md-12 col-lg-12 col-xl-12">
+          <marquee behavior="scroll" direction="left" scrollamount="10">
+            <h4>Breaking News: Stock Markets hit new highs today | Heavy rains expected in coastal areas | India
+              launches new satellite mission | Sports Update: Team wins by 5 wickets!
+            </h4>
+          </marquee>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+
   <!-- Home -->
   <section id="Home">
     <div class="container">
@@ -63,14 +80,18 @@
       </div>
       <div class="row">
         <h2 class="section-title">Top News</h2>
-            <ul class="list-group list-group-flush">
-                <li class="list-group-item">What is at stake for Hamas as its negotiator gathers for talks with Israel and US in Egypt?</li>
-                <li class="list-group-item">Is Russia going to sell its advanced jet engines to Pakistan?</li>
-                <li class="list-group-item">Japan: Sanae Takaichi must turn her breakthrough into a legacy</li>
-                <li class="list-group-item">How ex-Soros fund manager and financier Howard Rubin ran ‘sex dungeon’ at Manhattan penthouse</li>
-                <li class="list-group-item">‘You’re F***ing Negative’: Frustrated Trump snaps at Netanyahu over Gaza peace plan in a phone call: Report</li>
-                <li class="list-group-item">Watch: IDF says fighting continues in Gaza amid Trump’s peace plan, targets Hamas 'terror squads'</li>
-            </ul>
+        <ul class="list-group list-group-flush">
+          <li class="list-group-item">What is at stake for Hamas as its negotiator gathers for talks with Israel and US
+            in Egypt?</li>
+          <li class="list-group-item">Is Russia going to sell its advanced jet engines to Pakistan?</li>
+          <li class="list-group-item">Japan: Sanae Takaichi must turn her breakthrough into a legacy</li>
+          <li class="list-group-item">How ex-Soros fund manager and financier Howard Rubin ran ‘sex dungeon’ at
+            Manhattan penthouse</li>
+          <li class="list-group-item">‘You’re F***ing Negative’: Frustrated Trump snaps at Netanyahu over Gaza peace
+            plan in a phone call: Report</li>
+          <li class="list-group-item">Watch: IDF says fighting continues in Gaza amid Trump’s peace plan, targets Hamas
+            'terror squads'</li>
+        </ul>
       </div>
     </div>
   </section>
@@ -81,34 +102,45 @@
     <h1>Business News</h1>
     <div class="row mt-3 justify-content-evenly">
       <div class="card col-12 col-lg-4 col-md-6 col-xl-1" style="width: 18rem;">
-        <img src="https://t3.ftcdn.net/jpg/04/40/29/94/360_F_440299419_s4b12RfNDJvpplheVDmKdhFGJiHlAYNs.jpg"
+        <img
+          src="https://bsmedia.business-standard.com/_media/bs/img/article/2025-03/04/full/1741107784-6734.jpg?im=FeatureCrop,size=(446,251)"
           class="card-img-top" alt="Business_Image">
         <div class="card-body text-center ">
-          <h5 class="card-title">Business Image</h5>
-          <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's
-            content.</p>
+          <h5 class="card-title" style="font-weight: bold;">EcoEx raises $4 million to expand waste-tech and clean
+            solutions</h5>
+          <p class="card-text">Sustainable waste management solutions startup EcoEx has secured $4 million in a seed
+            funding round led by Dovetail Global Fund PCC, Navbharat Investment Fund and Narnolia Velox Fund, with
+            participation from domestic and international investors.
+          </p>
           <a href="#" class="btn btn-primary">Read More</a>
         </div>
       </div>
 
       <div class="card col-12 col-lg-4 col-md-6 col-xl-1" style="width: 18rem;">
-        <img src="https://t3.ftcdn.net/jpg/04/40/29/94/360_F_440299419_s4b12RfNDJvpplheVDmKdhFGJiHlAYNs.jpg"
+        <img
+          src="https://bsmedia.business-standard.com/_media/bs/img/article/2025-03/07/full/1741350853-441.jpg?im=FitAndFill=(826,465)"
           class="card-img-top" alt="Business_Image">
         <div class="card-body text-center ">
-          <h5 class="card-title">Business Image</h5>
-          <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's
-            content.</p>
+          <h5 class="card-title" style="font-weight: bold;">Kiwi launches interest-backed EMI on UPI with cashback
+            option
+          </h5>
+          <p class="card-text">Kiwi is rolling out an interest-backed EMI option on UPI payments, allowing users to
+            split big-ticket purchases into instalments while earning back the interest paid as cashback. It said the
+            interest amount will be refunded as cashback within 3 to 6 months.
+          </p>
           <a href="#" class="btn btn-primary">Read More</a>
         </div>
       </div>
 
       <div class="card col-12 col-lg-4 col-md-6 col-xl-1" style="width: 18rem;">
-        <img src="https://t3.ftcdn.net/jpg/04/40/29/94/360_F_440299419_s4b12RfNDJvpplheVDmKdhFGJiHlAYNs.jpg"
+        <img
+          src="https://bsmedia.business-standard.com/_media/bs/img/article/2025-08/01/full/1754035642-6752.jpg?im=FitAndFill=(826,465)"
           class="card-img-top" alt="Business_Image">
         <div class="card-body text-center ">
-          <h5 class="card-title">Business Image</h5>
-          <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's
-            content.</p>
+          <h5 class="card-title" style="font-weight: bold;">PhonePe posts 40% revenue surge, turns free cash flow</h5>
+          <p class="card-text">IPO-bound PhonePe recorded Rs 7,115 crore in revenue, reflecting a strong 40% growth,
+            according with the Registrar of Companies. This was accompanied by the company turning free cash flow
+            positive, with cash flow from operations amounting to Rs 1,202 crore.</p>
           <a href="#" class="btn btn-primary">Read More</a>
         </div>
       </div>
@@ -122,34 +154,30 @@
     <h1>Sports News</h1>
     <div class="row mt-3 justify-content-evenly">
       <div class="card col-12 col-lg-4 col-md-6 col-xl-1" style="width: 18rem;">
-        <img src="https://t3.ftcdn.net/jpg/04/40/29/94/360_F_440299419_s4b12RfNDJvpplheVDmKdhFGJiHlAYNs.jpg"
-          class="card-img-top" alt="Sports_Image">
+        <img src="https://images.indianexpress.com/2025/10/Varun-13.jpg?w=316" class="card-img-top" alt="Sports_Image">
         <div class="card-body text-center ">
-          <h5 class="card-title">Sports Image</h5>
-          <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's
-            content.</p>
+          <h5 class="card-title" style="font-weight: bold;">Players stayed off social media during Asia Cup, says Varun Chakaravarthy</h5>
+          <p class="card-text">Almost the entire Indian team stayed away from social media during the Asia Cup and had no clue, spinner Varun Chakaravarthy said on Tuesday.The Indian players refusing to shake hands with their Pakistani counterparts in light of the Pahalgam terror attack and the subsequent Operation Sindoor.</p>
           <a href="#" class="btn btn-primary">Read More</a>
         </div>
       </div>
 
       <div class="card col-12 col-lg-4 col-md-6 col-xl-1" style="width: 18rem;">
-        <img src="https://t3.ftcdn.net/jpg/04/40/29/94/360_F_440299419_s4b12RfNDJvpplheVDmKdhFGJiHlAYNs.jpg"
+        <img src="https://images.indianexpress.com/2025/10/Aman-5.jpg?w=640"
           class="card-img-top" alt="Sports_Image">
         <div class="card-body text-center ">
-          <h5 class="card-title">Sports Image</h5>
-          <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's
-            content.</p>
+          <h5 class="card-title" style="font-weight: bold;">Paris Olympics bronze medallist Aman Sehrawat handed one-year ban by WFI</h5>
+          <p class="card-text">2024 Paris Olympics bronze medal-winning wrestler Aman Sehrawat has been suspended for a year by the Wrestling Federation of India from September 23. The federation’s ruling bars him from all wrestling related activities.He was suspended by the WFI for missing weight at the WWC in Zagreb.</p>
           <a href="#" class="btn btn-primary">Read More</a>
         </div>
       </div>
 
       <div class="card col-12 col-lg-4 col-md-6 col-xl-1" style="width: 18rem;">
-        <img src="https://t3.ftcdn.net/jpg/04/40/29/94/360_F_440299419_s4b12RfNDJvpplheVDmKdhFGJiHlAYNs.jpg"
+        <img src="https://images.indianexpress.com/2025/10/Heather-Knight.jpg?w=640"
           class="card-img-top" alt="Sports_Image">
         <div class="card-body text-center ">
-          <h5 class="card-title">Sports Image</h5>
-          <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's
-            content.</p>
+          <h5 class="card-title" style="font-weight: bold;">Heather Knight saves England the blushes to seal 4-wicket win over spirited Bangladesh</h5>
+          <p class="card-text"> Heather Knight, who brought all her experience into play, staying unbeaten on 79 off 111 balls and putting on 79 runs for the unbroken seventh wicket with Charlie Dean to complete a nervy four-wicket win in the Women’s World Cup.Knight proceeded to guide her team to their second successive victory in the tournament</p>
           <a href="#" class="btn btn-primary">Read More</a>
         </div>
       </div>
@@ -157,7 +185,7 @@
   </div>
 
   <!-- Technology Cards -->
-   <div class="container mt-5" id="Technology">
+  <div class="container mt-5" id="Technology">
     <h1>Technology News</h1>
     <div class="row mt-3 justify-content-evenly">
       <div class="card col-12 col-lg-4 col-md-6 col-xl-1" style="width: 18rem;">
@@ -232,7 +260,56 @@
         </div>
       </div>
     </div>
-  </div> 
+  </div>
+
+  <!-- Footer  -->
+  <section id="footer" class="mt-5 p-4 bg-dark">
+    <div class="container">
+      <div class="row text-center">
+        <div class="col-12 col-sm-12 col-md-6 col-lg-3 fcontent">
+          <h4>References</h4>
+          <p>Getting started</p>
+          <p>Starter template</p>
+          <p>Webpack</p>
+          <p>Parcel</p>
+        </div>
+        <div class="col-12 col-sm-12 col-md-6 col-lg-3 fcontent">
+          <h4>References</h4>
+          <p>Getting started</p>
+          <p>Starter template</p>
+          <p>Webpack</p>
+          <p>Parcel</p>
+        </div>
+        <div class="col-12 col-sm-12 col-md-6 col-lg-3 fcontent">
+          <h4>References</h4>
+          <p>Getting started</p>
+          <p>Starter template</p>
+          <p>Webpack</p>
+          <p>Parcel</p>
+        </div>
+        <div class="col-12 col-sm-12 col-md-6 col-lg-3 fcontent">
+          <h4>References</h4>
+          <p>Getting started</p>
+          <p>Starter template</p>
+          <p>Webpack</p>
+          <p>Parcel</p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-12 icons text-center">
+          <i class="fa-brands fa-facebook"></i>
+          <i class="fa-brands fa-instagram"></i>
+          <i class="fa-brands fa-github"></i>
+          <i class="fa-brands fa-linkedin"></i>
+          <i class="fa-brands fa-whatsapp"></i>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="p-2 bg-dark text-center" style="color: white;">
+    <h5>&copy; All rights reserved to Hemanth</h5>
+  </section>
 
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
