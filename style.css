@@ -1,6 +1,7 @@
 *{
     /* border: 1px solid red; */
     font-family: sans-serif;
+    margin: 0px;
 }
 .navbar-brand{
     width: 10%;
@@ -14,6 +15,10 @@
 }
 #Home{
     margin-top: 3.5%;
+}
+.image:hover{
+    transform: scale(1.03);
+    transition-duration: 1.5s;
 }
 .fcontent p{
     color: rgb(221, 212, 212);
@@ -31,15 +36,35 @@
 .icons .fa-brands:hover{
     color: skyblue;
 }
-/* #marqueeTag{
-    margin-top: 5%;
-    margin-bottom: -5%;
-} */
-@media all and (min-width:349px) and (max-width:1400px) {
+@media all and (min-width:576px) and (max-width:1400px) {
     #marqueeTag{
-        margin-top: 5%;
-        margin-bottom: -5%;
+        margin-top: 6%;
+        margin-bottom: -7%;
         color: red;
-        font-size: 5px;
+        font-size: 18px;
     }
+}
+@media all and (min-width:1px) and (max-width:575px){
+    #marqueeTag{
+        margin-top: 15%;
+        margin-bottom: -7%;
+        color: red;
+        font-size: 18px;
+    }
+}
+.card img{
+    padding-top: 5px;
+}
+.card img:hover{
+    transform: scale(1.09);
+    transition-duration: 1.5s;
+}
+.card button:hover{
+    opacity: 0.5;
+}
+#collapseOne img{
+    width: 50%;
+    height: 50%;
+    aspect-ratio: 2/1;
+    margin-left: 25%;
 }
